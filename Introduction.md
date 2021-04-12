@@ -1,0 +1,1 @@
+This is the wiki for the functionality of the Human Language (Hlang). In this Wiki you will be able to see what you can do wit this language.
